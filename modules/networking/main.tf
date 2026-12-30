@@ -1,5 +1,7 @@
 # Declare the AWS provider requirement for this module
 terraform {
+  required_version = ">= 1.5.0"
+
   required_providers {
     aws = {
       source  = "hashicorp/aws"

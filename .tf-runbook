@@ -7,7 +7,7 @@
       aws s3api put-bucket-versioning \
         --bucket eessien-terraform-state \
         --versioning-configuration Status=Enabled
-    
+
     # enable s3 bucket server-side encryption
       aws s3api put-bucket-encryption \
         --bucket eessien-terraform-state \

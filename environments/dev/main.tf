@@ -1,5 +1,5 @@
 terraform {
-  required_version = ">= 1.10.0"
+  required_version = ">= 1.17.3"
 
   required_providers {
     aws = {
@@ -10,11 +10,11 @@ terraform {
 
   # Store state remotely in the S3 bucket you created in Step 1
   backend "s3" {
-    bucket         = "eessien-terraform-state"
-    key            = "dev/terraform.tfstate"
-    region         = "us-east-1"
-    encrypt        = true
-    dynamodb_table = "terraform-state-locks"
+    bucket       = "eessien-terraform-state"
+    key          = "dev/terraform.tfstate"
+    region       = "us-east-1"
+    encrypt      = true
+    use_lockfile = true
   }
 }
 
