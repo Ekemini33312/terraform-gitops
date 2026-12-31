@@ -1,6 +1,6 @@
 # Declare the AWS provider requirement for this module
 terraform {
-  required_version = ">= 1.5.0"
+  required_version = ">= 1.15.1"
 
   required_providers {
     aws = {
