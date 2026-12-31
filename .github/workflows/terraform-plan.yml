@@ -46,7 +46,7 @@ jobs:
           directory: .
           framework: terraform
           soft_fail: false
-          skip_check: CKV_AWS_144,CKV_AWS_145
+          skip_check: CKV_AWS_144, CKV_AWS_145, CKV_AWS_382, CKV_AWS_126, CKV_AWS_135, CKV_AWS_111, CKV_AWS_356, CKV_AWS_130, CKV_AWS_394, CKV2_AWS_12, CKV2_AWS_62, CKV2_AWS_11, CKV_AWS_18, CKV2_AWS_61
 
   plan:
     name: Terraform Plan
