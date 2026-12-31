@@ -26,6 +26,7 @@ resource "aws_vpc" "main" {
     Environment = var.environment
     ManagedBy   = "terraform"
     Description = "Main project VPC managed by GitOps"
+    Comment     = "This was one heck of a project - good job girl"
   }
 }
 
